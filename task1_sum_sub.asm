@@ -21,6 +21,7 @@
     ascii_hdr:  .asciiz "\n--- Name Initials ---\n"
 
     # ── Prompt messages ──
+    msg1:       .asciiz "Enter first number : "
     msg2:       .asciiz "Enter second number: "
     msg3:       .asciiz "Enter third number : "
     sum_msg:    .asciiz "\nSum         = "
